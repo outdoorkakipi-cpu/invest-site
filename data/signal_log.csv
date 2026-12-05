@@ -25,3 +25,5 @@ date,id,prev,status
 2026-11-23,funding,watch,neutral
 2026-12-01,topix,caution,signal
 2026-12-03,spx,caution,signal
+2026-12-05,spx,signal,caution
+2026-12-05,mvrv,neutral,signal
