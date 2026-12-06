@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:57:55.253233+09:00",
+ "generated": "2026-12-06T11:30:22.729815+09:00",
  "indicators": [
   {
    "id": "hy",
@@ -136,9 +136,9 @@
    "market": "crypto",
    "name": "BTC / 200週移動平均",
    "status": "signal",
-   "value": "0.64倍（$43,880）",
+   "value": "0.64倍（$43,647）",
    "summary": "長期の割安圏",
-   "asof": "2026-12-05",
+   "asof": "2026-12-06",
    "error": null
   },
   {
@@ -156,9 +156,9 @@
    "market": "crypto",
    "name": "Crypto Fear & Greed",
    "status": "watch",
-   "value": "9",
+   "value": "8",
    "summary": "極度の恐怖。回復待ち",
-   "asof": "2026-12-05",
+   "asof": "2026-12-06",
    "error": null
   },
   {
@@ -166,9 +166,9 @@
    "market": "crypto",
    "name": "ステーブルコイン総額",
    "status": "caution",
-   "value": "$279B",
+   "value": "$278B",
    "summary": "30日で-4.5%。資金が流出している",
-   "asof": "2026-12-05",
+   "asof": "2026-12-06",
    "error": null
   },
   {
@@ -176,9 +176,9 @@
    "market": "crypto",
    "name": "BTC 資金調達率（7日平均）",
    "status": "neutral",
-   "value": "0.0036%",
+   "value": "0.0034%",
    "summary": "平常（年率換算 約4%）",
-   "asof": "2026-12-05",
+   "asof": "2026-12-06",
    "error": null
   }
  ]
