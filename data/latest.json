@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:30:22.729815+09:00",
+ "generated": "2026-12-07T11:44:06.037463+09:00",
  "indicators": [
   {
    "id": "hy",
@@ -106,9 +106,9 @@
    "market": "jp",
    "name": "日経平均",
    "status": "caution",
-   "value": "59,945",
-   "summary": "200日線の下（乖離-4.1%）。中期は守り",
-   "asof": "2026-12-04",
+   "value": "59,931",
+   "summary": "200日線の下（乖離-4.2%）。中期は守り",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "status": "signal",
    "value": "411",
    "summary": "200日線を上抜け（乖離+0.6%）。中期上昇トレンド入りの候補",
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -126,9 +126,9 @@
    "market": "jp",
    "name": "ドル円",
    "status": "neutral",
-   "value": "160.93円",
-   "summary": "13週で+3.4%",
-   "asof": "2026-12-04",
+   "value": "160.91円",
+   "summary": "13週で+4.6%",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -136,9 +136,9 @@
    "market": "crypto",
    "name": "BTC / 200週移動平均",
    "status": "signal",
-   "value": "0.64倍（$43,647）",
+   "value": "0.68倍（$46,940）",
    "summary": "長期の割安圏",
-   "asof": "2026-12-06",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -146,9 +146,9 @@
    "market": "crypto",
    "name": "BTC MVRV",
    "status": "signal",
-   "value": "0.87",
+   "value": "0.83",
    "summary": "保有者の平均取得価格を下回る割安圏",
-   "asof": "2026-12-04",
+   "asof": "2026-12-05",
    "error": null
   },
   {
@@ -156,9 +156,9 @@
    "market": "crypto",
    "name": "Crypto Fear & Greed",
    "status": "watch",
-   "value": "8",
+   "value": "6",
    "summary": "極度の恐怖。回復待ち",
-   "asof": "2026-12-06",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -166,9 +166,9 @@
    "market": "crypto",
    "name": "ステーブルコイン総額",
    "status": "caution",
-   "value": "$278B",
-   "summary": "30日で-4.5%。資金が流出している",
-   "asof": "2026-12-06",
+   "value": "$279B",
+   "summary": "30日で-4.0%。資金が流出している",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -176,9 +176,9 @@
    "market": "crypto",
    "name": "BTC 資金調達率（7日平均）",
    "status": "neutral",
-   "value": "0.0034%",
-   "summary": "平常（年率換算 約4%）",
-   "asof": "2026-12-06",
+   "value": "0.0026%",
+   "summary": "平常（年率換算 約3%）",
+   "asof": "2026-12-07",
    "error": null
   }
  ]
