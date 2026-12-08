@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:44:06.037463+09:00",
+ "generated": "2026-12-08T16:11:15.978280+09:00",
  "indicators": [
   {
    "id": "hy",
@@ -76,9 +76,9 @@
    "market": "us",
    "name": "S&P500",
    "status": "caution",
-   "value": "7,297",
-   "summary": "200日線の下（乖離-1.0%）。中期は守り",
-   "asof": "2026-12-04",
+   "value": "7,223",
+   "summary": "200日線の下（乖離-2.0%）。中期は守り",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -86,9 +86,9 @@
    "market": "us",
    "name": "NASDAQ100",
    "status": "caution",
-   "value": "26,895",
-   "summary": "200日線の下（乖離-4.5%）。中期は守り",
-   "asof": "2026-12-04",
+   "value": "26,454",
+   "summary": "200日線の下（乖離-6.1%）。中期は守り",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -96,9 +96,9 @@
    "market": "us",
    "name": "S&P500 200日線より上の銘柄割合",
    "status": "neutral",
-   "value": "60%",
+   "value": "58%",
    "summary": "中立圏",
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -106,9 +106,9 @@
    "market": "jp",
    "name": "日経平均",
    "status": "caution",
-   "value": "59,931",
-   "summary": "200日線の下（乖離-4.2%）。中期は守り",
-   "asof": "2026-12-07",
+   "value": "60,012",
+   "summary": "200日線の下（乖離-4.1%）。中期は守り",
+   "asof": "2026-12-08",
    "error": null
   },
   {
@@ -116,9 +116,9 @@
    "market": "jp",
    "name": "TOPIX（ETF 1306）",
    "status": "signal",
-   "value": "411",
-   "summary": "200日線を上抜け（乖離+0.6%）。中期上昇トレンド入りの候補",
-   "asof": "2026-12-07",
+   "value": "410",
+   "summary": "200日線を上抜け（乖離+0.2%）。中期上昇トレンド入りの候補",
+   "asof": "2026-12-08",
    "error": null
   },
   {
@@ -126,9 +126,9 @@
    "market": "jp",
    "name": "ドル円",
    "status": "neutral",
-   "value": "160.91円",
-   "summary": "13週で+4.6%",
-   "asof": "2026-12-07",
+   "value": "160.40円",
+   "summary": "13週で+4.5%",
+   "asof": "2026-12-08",
    "error": null
   },
   {
@@ -136,9 +136,9 @@
    "market": "crypto",
    "name": "BTC / 200週移動平均",
    "status": "signal",
-   "value": "0.68倍（$46,940）",
+   "value": "0.69倍（$47,463）",
    "summary": "長期の割安圏",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "error": null
   },
   {
@@ -146,9 +146,9 @@
    "market": "crypto",
    "name": "BTC MVRV",
    "status": "signal",
-   "value": "0.83",
+   "value": "0.92",
    "summary": "保有者の平均取得価格を下回る割安圏",
-   "asof": "2026-12-05",
+   "asof": "2026-12-07",
    "error": null
   },
   {
@@ -156,9 +156,9 @@
    "market": "crypto",
    "name": "Crypto Fear & Greed",
    "status": "watch",
-   "value": "6",
+   "value": "7",
    "summary": "極度の恐怖。回復待ち",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "error": null
   },
   {
@@ -167,8 +167,8 @@
    "name": "ステーブルコイン総額",
    "status": "caution",
    "value": "$279B",
-   "summary": "30日で-4.0%。資金が流出している",
-   "asof": "2026-12-07",
+   "summary": "30日で-3.7%。資金が流出している",
+   "asof": "2026-12-08",
    "error": null
   },
   {
@@ -176,9 +176,9 @@
    "market": "crypto",
    "name": "BTC 資金調達率（7日平均）",
    "status": "neutral",
-   "value": "0.0026%",
-   "summary": "平常（年率換算 約3%）",
-   "asof": "2026-12-07",
+   "value": "0.0015%",
+   "summary": "平常（年率換算 約2%）",
+   "asof": "2026-12-08",
    "error": null
   }
  ]
