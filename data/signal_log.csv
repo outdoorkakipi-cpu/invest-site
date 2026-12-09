@@ -27,3 +27,4 @@ date,id,prev,status
 2026-12-03,spx,caution,signal
 2026-12-05,spx,signal,caution
 2026-12-05,mvrv,neutral,signal
+2026-12-09,topix,signal,caution
