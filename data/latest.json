@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:51:08.449484+09:00",
+ "generated": "2026-12-18T09:51:34.199734+09:00",
  "indicators": [
   {
    "id": "hy",
@@ -76,9 +76,9 @@
    "market": "us",
    "name": "S&P500",
    "status": "caution",
-   "value": "6,974",
-   "summary": "200日線の下（乖離-5.4%）。中期は守り",
-   "asof": "2026-12-16",
+   "value": "7,197",
+   "summary": "200日線の下（乖離-2.4%）。中期は守り",
+   "asof": "2026-12-17",
    "error": null
   },
   {
@@ -86,9 +86,9 @@
    "market": "us",
    "name": "NASDAQ100",
    "status": "caution",
-   "value": "26,253",
-   "summary": "200日線の下（乖離-7.0%）。中期は守り",
-   "asof": "2026-12-16",
+   "value": "27,406",
+   "summary": "200日線の下（乖離-2.9%）。中期は守り",
+   "asof": "2026-12-17",
    "error": null
   },
   {
@@ -96,9 +96,9 @@
    "market": "us",
    "name": "S&P500 200日線より上の銘柄割合",
    "status": "neutral",
-   "value": "43%",
+   "value": "47%",
    "summary": "中立圏",
-   "asof": "2026-12-15",
+   "asof": "2026-12-17",
    "error": null
   },
   {
@@ -106,9 +106,9 @@
    "market": "jp",
    "name": "日経平均",
    "status": "caution",
-   "value": "59,237",
-   "summary": "200日線の下（乖離-5.4%）。中期は守り",
-   "asof": "2026-12-17",
+   "value": "60,703",
+   "summary": "200日線の下（乖離-3.1%）。中期は守り",
+   "asof": "2026-12-18",
    "error": null
   },
   {
@@ -116,9 +116,9 @@
    "market": "jp",
    "name": "TOPIX（ETF 1306）",
    "status": "caution",
-   "value": "400",
-   "summary": "200日線の下（乖離-2.3%）。中期は守り",
-   "asof": "2026-12-17",
+   "value": "406",
+   "summary": "200日線の下（乖離-0.7%）。中期は守り",
+   "asof": "2026-12-18",
    "error": null
   },
   {
@@ -126,9 +126,9 @@
    "market": "jp",
    "name": "ドル円",
    "status": "neutral",
-   "value": "162.06円",
-   "summary": "13週で+3.8%",
-   "asof": "2026-12-17",
+   "value": "161.45円",
+   "summary": "13週で+3.4%",
+   "asof": "2026-12-18",
    "error": null
   },
   {
@@ -136,9 +136,9 @@
    "market": "crypto",
    "name": "BTC / 200週移動平均",
    "status": "signal",
-   "value": "0.65倍（$44,886）",
+   "value": "0.66倍（$45,104）",
    "summary": "長期の割安圏",
-   "asof": "2026-12-17",
+   "asof": "2026-12-18",
    "error": null
   },
   {
@@ -148,7 +148,7 @@
    "status": "signal",
    "value": "0.87",
    "summary": "保有者の平均取得価格を下回る割安圏",
-   "asof": "2026-12-15",
+   "asof": "2026-12-16",
    "error": null
   },
   {
@@ -176,9 +176,9 @@
    "market": "crypto",
    "name": "BTC 資金調達率（7日平均）",
    "status": "neutral",
-   "value": "0.0014%",
-   "summary": "平常（年率換算 約1%）",
-   "asof": "2026-12-17",
+   "value": "0.0019%",
+   "summary": "平常（年率換算 約2%）",
+   "asof": "2026-12-18",
    "error": null
   }
  ]
