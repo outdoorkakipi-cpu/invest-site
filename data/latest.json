@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:26:57.832911+09:00",
+ "generated": "2026-12-27T09:58:09.151083+09:00",
  "indicators": [
   {
    "id": "hy",
@@ -106,9 +106,9 @@
    "market": "jp",
    "name": "日経平均",
    "status": "caution",
-   "value": "60,615",
-   "summary": "200日線の下（乖離-3.3%）。中期は守り",
-   "asof": "2026-12-24",
+   "value": "60,245",
+   "summary": "200日線の下（乖離-3.9%）。中期は守り",
+   "asof": "2026-12-25",
    "error": null
   },
   {
@@ -136,19 +136,19 @@
    "market": "crypto",
    "name": "BTC / 200週移動平均",
    "status": "signal",
-   "value": "0.72倍（$49,943）",
+   "value": "0.71倍（$49,261）",
    "summary": "長期の割安圏",
-   "asof": "2026-12-26",
+   "asof": "2026-12-27",
    "error": null
   },
   {
    "id": "mvrv",
    "market": "crypto",
    "name": "BTC MVRV",
-   "status": "signal",
-   "value": "1.00",
-   "summary": "保有者の平均取得価格を下回る割安圏",
-   "asof": "2026-12-24",
+   "status": "neutral",
+   "value": "1.01",
+   "summary": "中立圏（1〜3）",
+   "asof": "2026-12-25",
    "error": null
   },
   {
@@ -156,9 +156,9 @@
    "market": "crypto",
    "name": "Crypto Fear & Greed",
    "status": "watch",
-   "value": "15",
+   "value": "16",
    "summary": "極度の恐怖。回復待ち",
-   "asof": "2026-12-26",
+   "asof": "2026-12-27",
    "error": null
   },
   {
@@ -167,7 +167,7 @@
    "name": "ステーブルコイン総額",
    "status": "neutral",
    "value": "$279B",
-   "summary": "30日で-0.8%",
+   "summary": "30日で-0.9%",
    "asof": "2026-12-26",
    "error": null
   },
@@ -176,9 +176,9 @@
    "market": "crypto",
    "name": "BTC 資金調達率（7日平均）",
    "status": "neutral",
-   "value": "0.0043%",
-   "summary": "平常（年率換算 約5%）",
-   "asof": "2026-12-26",
+   "value": "0.0036%",
+   "summary": "平常（年率換算 約4%）",
+   "asof": "2026-12-27",
    "error": null
   }
  ]
