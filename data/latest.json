@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:58:11.012098+09:00",
+ "generated": "2027-01-02T11:06:02.646804+09:00",
  "indicators": [
   {
    "id": "hy",
@@ -96,9 +96,9 @@
    "market": "us",
    "name": "S&P500 200日線より上の銘柄割合",
    "status": "neutral",
-   "value": "54%",
+   "value": "50%",
    "summary": "中立圏",
-   "asof": "2026-12-30",
+   "asof": "2026-12-31",
    "error": null
   },
   {
@@ -136,19 +136,19 @@
    "market": "crypto",
    "name": "BTC / 200週移動平均",
    "status": "signal",
-   "value": "0.71倍（$49,138）",
+   "value": "0.68倍（$47,214）",
    "summary": "長期の割安圏",
-   "asof": "2027-01-01",
+   "asof": "2027-01-02",
    "error": null
   },
   {
    "id": "mvrv",
    "market": "crypto",
    "name": "BTC MVRV",
-   "status": "neutral",
-   "value": "1.01",
-   "summary": "中立圏（1〜3）",
-   "asof": "2026-12-30",
+   "status": "signal",
+   "value": "1.00",
+   "summary": "保有者の平均取得価格を下回る割安圏",
+   "asof": "2026-12-31",
    "error": null
   },
   {
@@ -156,9 +156,9 @@
    "market": "crypto",
    "name": "Crypto Fear & Greed",
    "status": "watch",
-   "value": "19",
+   "value": "12",
    "summary": "極度の恐怖。回復待ち",
-   "asof": "2027-01-01",
+   "asof": "2027-01-02",
    "error": null
   },
   {
@@ -167,8 +167,8 @@
    "name": "ステーブルコイン総額",
    "status": "neutral",
    "value": "$278B",
-   "summary": "30日で-0.9%",
-   "asof": "2027-01-01",
+   "summary": "30日で-0.7%",
+   "asof": "2027-01-02",
    "error": null
   },
   {
@@ -176,9 +176,9 @@
    "market": "crypto",
    "name": "BTC 資金調達率（7日平均）",
    "status": "neutral",
-   "value": "0.0033%",
-   "summary": "平常（年率換算 約4%）",
-   "asof": "2027-01-01",
+   "value": "0.0024%",
+   "summary": "平常（年率換算 約3%）",
+   "asof": "2027-01-02",
    "error": null
   }
  ]
